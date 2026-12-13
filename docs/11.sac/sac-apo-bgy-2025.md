@@ -5,14 +5,6 @@
 
 Abiturqualifikationsberechnung gemäß Verordnung des Sächsischen Staatsministeriums für Kultus über Berufliche Gymnasien im Freistaat Sachsen (Schulordnung Berufliche Gymnasien – BGySO).
 
-//// Verordnung Fachrichtungen Biotechnologie, Technik-, Agrar-, Ernährungs-, Informations- u. Kommunikationswissenschaft. ////
-
-Änderung 01/2021 gemäß Rundschreiben "Regelung der Einbringungs- und Belegverpflichtung im Kurshalbjahr 12/II bzw. 13/II" vom 29.01.2021
-
-*Der Schüler ist zur Teilnahme am Unterricht in den Kursen, die gemäß § 38 der Schulordnung Berufliche Gymnasien zur Erfüllung der Belegungspflicht notwendig sind, verpflichtet. Die Be-legpflicht in der Jahrgangsstufe 13 für eines der in Absatz 1 Satz 1 Nummer 3, 5 oder Nummer 6 der Schulordnung Berufliche Gymnasien genannten Fächer kann entfallen, wenn das nicht fort-geführte Grundkursfach kein Prüfungsfach ist und die Voraussetzung für die Zuerkennung der allgemeinen Hochschulreife in der Fremdsprache nicht gefährdet ist.
-Darüber hinaus kann der Schüler an weiteren Kursen aus dem Unterrichtsangebot der Nichtprü-fungsfächer teilnehmen. In diesem Fall nimmt er an den Leistungsermittlungen dieser Kurse teil. Diese fließen in das Kurshalbjahresergebnis 13/II in diesem Fach ein. Der Schüler teilt seinem Tutor/Oberstufenberater bis spätestens zum 27. April 2021 mit, ob und an welchen weiteren Fächern er am Unterricht teilnimmt. Unterricht in den Prüfungsfächern findet nicht statt.
-Einzubringen sind mindestens 34 und höchstens 36 Kurshalbjahresergebnisse.*
-
 ## Verzeichnis Verordnung
 
 Bitte legen Sie unter `Extras > Schlüsselverzeichnisse > Verordnungen` eine neue Zeile an und füllen Sie diese mit den nachstehenden Werten. Beim Synchronisieren der Schüler in das Menü `Abitur` weisen Sie den Schülern die Verordnung zu.
