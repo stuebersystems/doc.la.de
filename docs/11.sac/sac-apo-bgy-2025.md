@@ -121,7 +121,7 @@ Das Merkmal muss im Menü `Abitur > Qualifikation > Merkmal` eingetragen sein. E
 |---------|------------------------------------------|
 | A       | Neu einsetzende Fremdsprache, 2 Kurse müssen eingebracht werden (entspricht dem Niveau A) |
 
-## § 52 Zusätzliche mündliche Prüfung 
+## § 51 Zusätzliche mündliche Prüfung 
 
 Das Berechnungsskript weist Sie darauf hin, wenn gemäß § 51 Absatz 2 und 3 eine zusätzliche mündliche Prüfung durchzuführen ist.
 
